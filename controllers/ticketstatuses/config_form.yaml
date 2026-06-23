@@ -1,0 +1,27 @@
+# ===================================
+#  Form Behavior Config
+# ===================================
+
+# Record name
+name: quendistudio.support::lang.ticketstatus.name
+
+# Model Form Field configuration
+form: $/quendistudio/support/models/ticketstatus/fields.yaml
+
+# Model Class name
+modelClass: Quendistudio\Support\Models\TicketStatus
+
+# Default redirect location
+defaultRedirect: quendistudio/support/ticketstatuses
+
+# Create page
+create:
+    title: quendistudio.support::lang.ticketstatus.create
+    redirect: quendistudio/support/ticketstatuses/update/:id
+    redirectClose: quendistudio/support/ticketstatuses
+
+# Update page
+update:
+    title: quendistudio.support::lang.ticketstatus.edit
+    redirect: quendistudio/support/ticketstatuses
+    redirectClose: quendistudio/support/ticketstatuses

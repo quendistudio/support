@@ -1,0 +1,16 @@
+1.0.1:
+    - First version of Support plugin.
+    - create_tickets_table.php
+    - create_ticket_types_table.php
+    - create_ticket_messages_table.php
+    - create_ticket_statuses_table.php
+    - seed_ticket_statuses_table.php
+    - seed_ticket_types_table.php
+2.0.0:
+    - Convert to Quendistudio namespace.
+    - convert_data.php
+2.0.1:
+    - Permissions recovered
+    - update_permissions.php
+2.0.2:
+    - English defaults for seeds, mail templates, and regional settings (mail locale, datetime format)

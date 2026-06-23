@@ -1,0 +1,20 @@
+subject = "{{ mail_subject }}"
+==
+
+{{ mail_greeting }}
+
+{{ mail_intro }}
+
+{{ ticket.subject }}
+
+{{ reply|md|striptags }}
+
+==
+
+<p>{{ mail_greeting }}</p>
+
+<p>{{ mail_intro_html|raw }}</p>
+
+<hr>
+
+<p>{{ reply|md|raw }}</p>

@@ -1,0 +1,40 @@
+# ===================================
+#  Form Field Definitions
+# ===================================
+
+tabs:
+
+    fields:
+
+        mail_locale:
+            tab: quendistudio.support::lang.tab.regional
+            label: quendistudio.support::lang.field.mail_locale
+            type: dropdown
+            span: left
+            default: en
+            options:
+                app: quendistudio.support::lang.field.mail_locale_app
+                en: English
+                fr: Français
+                pl: Polski
+
+        datetime_format:
+            tab: quendistudio.support::lang.tab.regional
+            label: quendistudio.support::lang.field.datetime_format
+            comment: quendistudio.support::lang.field.datetime_format_comment
+            type: text
+            span: right
+            default: 'Y-m-d H:i'
+
+        support_team:
+            tab: quendistudio.support::lang.tab.support_team
+            span: full
+            type: repeater
+            form:
+                fields:
+                    name:
+                        label: quendistudio.support::lang.field.name
+                        span: left
+                    email:
+                        label: quendistudio.support::lang.field.email
+                        span: right

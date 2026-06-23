@@ -1,0 +1,27 @@
+# ===================================
+#  Form Behavior Config
+# ===================================
+
+# Record name
+name: quendistudio.support::lang.tickettype.name
+
+# Model Form Field configuration
+form: $/quendistudio/support/models/tickettype/fields.yaml
+
+# Model Class name
+modelClass: Quendistudio\Support\Models\TicketType
+
+# Default redirect location
+defaultRedirect: quendistudio/support/tickettypes
+
+# Create page
+create:
+    title: quendistudio.support::lang.tickettype.create
+    redirect: quendistudio/support/tickettypes/update/:id
+    redirectClose: quendistudio/support/tickettypes
+
+# Update page
+update:
+    title: quendistudio.support::lang.tickettype.edit
+    redirect: quendistudio/support/tickettypes
+    redirectClose: quendistudio/support/tickettypes

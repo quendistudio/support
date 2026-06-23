@@ -1,0 +1,22 @@
+<?php
+/**
+ * Rendered by Quendistudio.Skin on the ticket list (index). Unused without Skin — side menu keeps types/statuses.
+ */
+if ($this->action === 'index'): ?>
+    <?php if ($this->user->hasAccess(['quendistudio.support.access_ticket_statuses', 'quendistudio.support.access_ticket_types'])): ?>
+        <div class="breadcrumb-buttons">
+            <div class="btn-toolbar" role="toolbar" aria-label="Actions">
+                <?php if ($this->user->hasAccess('quendistudio.support.access_ticket_types')): ?>
+                    <a href="<?= Backend::url('quendistudio/support/tickettypes') ?>" class="btn btn-default btn-sm wn-icon-list">
+                        <?= e(trans('quendistudio.support::lang.tickettype.manage')) ?>
+                    </a>
+                <?php endif ?>
+                <?php if ($this->user->hasAccess('quendistudio.support.access_ticket_statuses')): ?>
+                    <a href="<?= Backend::url('quendistudio/support/ticketstatuses') ?>" class="btn btn-default btn-sm wn-icon-check-square">
+                        <?= e(trans('quendistudio.support::lang.ticketstatus.manage')) ?>
+                    </a>
+                <?php endif ?>
+            </div>
+        </div>
+    <?php endif ?>
+<?php endif ?>

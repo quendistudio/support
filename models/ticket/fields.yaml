@@ -1,0 +1,70 @@
+# ===================================
+#  Form Field Definitions
+# ===================================
+
+fields:
+
+    ticket_toolbar@update:
+        type: ticket_toolbar
+
+    ticket_toolbar@preview:
+        type: ticket_toolbar
+
+tabs:
+
+    fields:
+
+        ticket_messages@update:
+            type: ticket_messages
+            tab: quendistudio.support::lang.tab.messages
+
+        ticket_messages@preview:
+            type: ticket_messages
+            tab: quendistudio.support::lang.tab.messages
+
+        reply@update:
+            tab: quendistudio.support::lang.tab.messages
+            type: richeditor
+            toolbarButtons: fullscreen|undo|redo|clearFormatting|selectAll|||insertLink|insertImage|insertTable|insertHR|||html|-|bold|italic|underline|strikeThrough|||paragraphFormat|quote|||align|formatOL|formatUL|outdent|indent
+            editorOptions:
+                imageDefaultWidth: 500
+                imageDefaultAlign: left
+                autoFocus: true
+            size: large
+            span: right
+
+        send_btn@update:
+            tab: quendistudio.support::lang.tab.messages
+            type: partial
+            path: $/quendistudio/support/controllers/tickets/_send_btn.htm
+
+        subject:
+            label: quendistudio.support::lang.field.subject
+            tab: quendistudio.support::lang.tab.details
+            span: left
+
+        type:
+            label: quendistudio.support::lang.field.type
+            tab: quendistudio.support::lang.tab.details
+            type: relation
+            nameFrom: name
+            descriptionFrom: description
+            span: right
+
+        content:
+            label: quendistudio.support::lang.field.content
+            tab: quendistudio.support::lang.tab.details
+            comment: quendistudio.support::lang.field.content_comment
+            type: richeditor
+            toolbarButtons: fullscreen|bold|italic|underline|strikeThrough|||paragraphFormat|quote|||align|formatOL|formatUL|outdent|indent|||insertLink|insertImage|insertTable|insertHR|||undo|redo|clearFormatting|selectAll|||html
+            editorOptions:
+                imageDefaultWidth: 900
+                imageDefaultAlign: left
+            size: giant
+
+        attachments:
+            label: quendistudio.support::lang.field.attachments
+            tab: quendistudio.support::lang.tab.details
+            type: fileupload
+            mode: file
+            comment: quendistudio.support::lang.field.attachments_comment
