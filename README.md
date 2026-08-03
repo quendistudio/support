@@ -107,7 +107,7 @@ Review before publishing or adopting in a generic project:
 
 ## Support
 
-- Issues: [github.com/quendistudio/support](https://github.com/quendistudio/support) (when published)
+- Issues: [github.com/quendistudio/support](https://github.com/quendistudio/support)
 - Website: [quendistudio.com](https://quendistudio.com)
 
 ## License
